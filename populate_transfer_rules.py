@@ -63,6 +63,9 @@ from time import perf_counter
 from cuny_divisions import ignore_institutions
 from psycopg.rows import namedtuple_row
 
+
+csv.field_size_limit(sys.maxsize)
+
 soft, hard = resource.getrlimit(resource.RLIMIT_NOFILE)
 resource.setrlimit(resource.RLIMIT_NOFILE, [0x400, hard])
 
