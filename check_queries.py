@@ -209,7 +209,7 @@ if __name__ == '__main__':
 
   # Check new query dates
   # -----------------------------------------------------------------------------------------------
-  # To creare a valid cache of CUNYfirst data, all queries must have been run on the same day.
+  # To create a valid cache of CUNYfirst data, all queries must have been run on the same day.
   new_mod_date = None
   if args.skip_date_check:
     print('Skip date checking')
@@ -303,7 +303,7 @@ if __name__ == '__main__':
           print(f'{target_query} moved to {archive_dir}/{target_query.stem}_{prev_mod_date}.csv',
                 file=sys.stderr)
       else:
-        # This happens when new queries are to the project: there is no 'latest' query available yet
+        # This happens when queries are new to the project: there is no 'latest' query available yet
         notices.append(f'NOTICE: Unable to archive {target_query} because it does not exist')
 
     # latest_queries_dir should now be empty
